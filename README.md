@@ -1,390 +1,413 @@
-# 💰 Finlytics AI — Intelligent Personal Finance Analytics Platform
+# Finlytics AI — Intelligent Personal Finance Analytics Platform
 
-Finlytics AI is an AI-powered personal finance intelligence platform that transforms raw bank statements into actionable financial insights. Built with modern full-stack technologies, machine learning, and Generative AI, it automatically categorizes transactions, detects spending anomalies, forecasts financial trends, and generates personalized financial recommendations through an interactive AI advisor.
+Finlytics AI is an AI-powered personal finance analytics platform that transforms transaction data into meaningful financial insights. It combines Machine Learning, Generative AI, and full-stack development to help users understand spending patterns, monitor budgets, identify unusual transactions, forecast expenses, and make informed financial decisions.
 
-Designed for individuals seeking intelligent budgeting, spending optimization, and financial risk analysis.
+The platform provides an interactive financial dashboard, intelligent transaction categorization, anomaly detection, financial forecasting, budget planning, subscription tracking, and a Gemini-powered AI Financial Copilot.
 
-🚀 Features
+## Key Features
 
-📊 Smart Financial Dashboard
-Monitor your complete financial health from one place.
+### 1. Smart Financial Dashboard
+- Total spending and income analysis.
+- Average spending and highest expense tracking.
+- Financial health and risk scores.
+- Monthly spending trends.
+- Category-wise expense distribution.
+- Financial analytics and PDF report generation.
 
-Features include:
+### 2. Intelligent Transaction Management
+- Add and manage financial transactions.
+- Import bank statements using CSV.
+- Automatic transaction categorization.
+- Merchant recognition and normalization.
+- Transaction history and filtering.
+- Individual and bulk transaction management.
 
-Total Spending
-Average Spending
-Highest Expense
-Financial Health Score
-Risk Score
-Monthly Spending Trends
-Category Allocation Charts
-PDF Report Export
+### 3. ML-Based Transaction Categorization
+Automatically classifies transaction descriptions into appropriate spending categories.
 
-💳 Intelligent Transaction Management
-Manage transactions effortlessly.
+**Examples:**
+- `STARBUCKS COFFEE` → Food
+- `UBER TRIP` → Transport
+- `NETFLIX` → Entertainment
 
-Supports:
+**Techniques:**
+- TF-IDF vectorization.
+- Text similarity matching.
+- Rule-based classification.
+- Merchant intelligence.
 
-Manual Transaction Entry
-Secure CSV Bank Statement Upload
-Automatic Category Detection
-Merchant Recognition
-Transaction History
-Delete & Refresh Operations
-
-🤖 Machine Learning Transaction Classification
-Automatically categorizes transaction descriptions using NLP.
-
-Examples:
-
-STARBUCKS COFFEE
-→ Food & Dining (94%)
-
-UBER TRIP
-→ Transport (98%)
-
-NETFLIX
-→ Entertainment
-
-Powered by:
-
-TF-IDF Vectorization
-Similarity Matching
-Rule-based Classification
-
-🚨 AI Anomaly Detection
-Uses Isolation Forest Machine Learning to detect unusual financial activities.
+### 4. Intelligent Anomaly Detection
+Identifies unusual financial transactions using an Isolation Forest implementation in TypeScript.
 
 Detects:
+- Unusually high-value transactions.
+- Spending spikes.
+- Merchant-related irregularities.
+- Category spending deviations.
+- Unusual transaction patterns.
 
-High-value purchases
-Suspicious merchant behavior
-Spending spikes
-Unusual transaction timing
-Budget outliers
+The platform also provides risk scores, transaction classifications, and anomaly explanations.
 
-Includes:
-
-Isolation Score
-Risk Rating
-AI-generated protection recommendations
-
-📈 Financial Forecasting
-Analyze future spending trends using historical transaction patterns.
-
-Provides:
-
-Spending projections
-Expense forecasts
-Budget trend visualization
-Financial outlook
-
-🧠 Gemini AI Financial Advisor
-Receive personalized financial guidance powered by Google Gemini.
-
-The advisor generates:
-
-Executive Summary
-Spending Analysis
-Cash Flow Analysis
-Financial Health Report
-Personalized Recommendations
-Savings Opportunities
-Risk Assessment
-Budget Optimization Strategy
-
-📄 Professional PDF Reports
-Export detailed financial reports containing:
-
-Executive Summary
-Charts
-Spending Distribution
-Risk Analysis
-AI Recommendations
-Transaction Summary
-
-🔒 Secure Authentication
-Authentication powered by secure login.
+### 5. Financial Forecasting
+Predicts future spending patterns using historical transaction data.
 
 Features:
+- Multi-horizon expense forecasting.
+- Future spending projections.
+- Daily and monthly financial trends.
+- Forecast confidence intervals.
+- Recommended financial buffers.
 
-User Registration
-Login
-Password Visibility Toggle
-Session Management
+### 6. Gemini AI Financial Advisor
+Integrates the Google Gemini API to generate personalized financial insights based on the user's transaction history.
+
+Generates:
+- Financial executive summaries.
+- Spending and cash-flow analysis.
+- Financial health reports.
+- Savings opportunities.
+- Personalized recommendations.
+- Risk assessments.
+- Budget optimization suggestions.
+
+The application includes model fallback and local financial intelligence fallback handling when Gemini is temporarily unavailable.
+
+### 7. AI Financial Copilot
+An interactive conversational assistant that answers questions about financial activity using the user's transaction data.
+
+Users can ask questions about:
+- Spending trends.
+- Monthly expenses.
+- Recurring payments.
+- Unusual transactions.
+- Savings opportunities.
+- Budget optimization.
+
+### 8. Budget Planner
+- Create category-wise budgets.
+- Monitor allocated amounts.
+- Track spending against budget limits.
+- Identify potential overspending.
+- Receive budget-related insights.
+
+### 9. Subscription & Bills Tracking
+- Identify recurring spending patterns.
+- Track subscription payments.
+- Monitor recurring expenses.
+- Analyze fixed and variable commitments.
+- Review upcoming payment information.
+
+### 10. Financial Comparison & Insights
+- Compare financial periods.
+- Analyze category-level spending.
+- Understand merchant spending patterns.
+- Review financial health indicators.
+- Generate actionable financial insights.
+
+### 11. PDF Financial Reports
+Generate downloadable financial reports containing:
+- Executive summaries.
+- Financial statistics.
+- Spending distribution.
+- Charts and analytics.
+- Risk analysis.
+- AI-generated recommendations.
+
+### 12. User Authentication
+- User registration.
+- Login and logout.
+- Password hashing using bcrypt.
+- User-specific financial records.
+- Session-based authentication.
 
 ---
 
-# 📸 Platform Preview & UI Showcase
+## 🖥️ Platform Screenshots
 
-### 1. AI-Powered Authentication & Landing Experience
+### 1. Authentication & Landing Experience
 
-Modern authentication interface introducing Finlytics AI with live ML transaction classification and AI financial insights.
-
-<img width="1898" height="1004" alt="Screenshot 2026-08-03 140648" src="https://github.com/user-attachments/assets/77625ff0-bb9d-41cb-8a69-5fbc63d1afb7" />
-
----
+<img width="1898" height="1004" alt="Finlytics AI Authentication" src="https://github.com/user-attachments/assets/77625ff0-bb9d-41cb-8a69-5fbc63d1afb7" />
 
 ### 2. Manual Transaction Entry
 
-Add individual transactions with automatic AI-powered category classification.
+<img width="851" height="646" alt="Transaction Entry" src="https://github.com/user-attachments/assets/2bfdae7c-66d5-4076-ae63-8fbc68b45092" />
 
-<img width="851" height="646" alt="Screenshot 2026-08-03 140743" src="https://github.com/user-attachments/assets/2bfdae7c-66d5-4076-ae63-8fbc68b45092" />
+### 3. CSV Bank Statement Import
 
----
+<img width="811" height="542" alt="CSV Import" src="https://github.com/user-attachments/assets/2bfdae7c-66d5-4076-ae63-8fbc68b45092" />
 
-### 3. Secure CSV Statement Import
+### 4. Financial Analytics Dashboard
 
-Upload bank statements using drag-and-drop CSV import.
+<img width="1895" height="1010" alt="Financial Dashboard" src="https://github.com/user-attachments/assets/4a61e97e-abf5-4677-8d5b-9cc832473db1" />
 
-<img width="811" height="542" alt="Screenshot 2026-08-03 140800" src="https://github.com/user-attachments/assets/bbbbf807-7d8f-4530-bcfb-3804c9f13738" />
+### 5. Transaction Ledger
 
----
+<img width="1896" height="1005" alt="Transaction Ledger" src="https://github.com/user-attachments/assets/05372b25-850e-4044-9900-0a51d879d1da" />
 
-### 5. Financial Analytics Dashboard
+### 6. Budget Planner
 
-Interactive dashboard showing financial metrics, spending trends, category allocation, and AI-generated insights.
+<img width="1896" height="1015" alt="Budget Planner" src="https://github.com/user-attachments/assets/aaa0b917-ccc3-4adf-894a-f17a7022263e" />
 
-<img width="1895" height="1010" alt="Screenshot 2026-08-20 161723" src="https://github.com/user-attachments/assets/4a61e97e-abf5-4677-8d5b-9cc832473db1" />
+### 7. Financial Insights
 
----
+<img width="1896" height="942" alt="Financial Insights" src="https://github.com/user-attachments/assets/9d849e80-f7d3-4847-9c18-5eacbaa1e6a4" />
 
-### 6. Transaction Ledger
+### 8. AI Financial Copilot
 
-Comprehensive ledger with categorized transactions, suspicious activity detection, and statement history.
-<img width="1896" height="1005" alt="Screenshot 2026-08-03 150927" src="https://github.com/user-attachments/assets/05372b25-850e-4044-9900-0a51d879d1da" />
+<img width="1898" height="1009" alt="AI Copilot" src="https://github.com/user-attachments/assets/2e8b2e02-1b76-49e3-82db-d829b022df59" />
 
----
+### 9. Subscriptions & Bills
 
-### 7. Budget Planner
+<img width="1898" height="1015" alt="Subscriptions" src="https://github.com/user-attachments/assets/17f026eb-41cf-430c-a67b-e0f92619489c" />
 
-Dynamic target allocation and tracking system designed to establish monthly category limits and prevent overspending.
+### 10. Unusual Expenses Detection
 
-<img width="1896" height="1015" alt="Screenshot 2026-08-20 162027" src="https://github.com/user-attachments/assets/aaa0b917-ccc3-4adf-894a-f17a7022263e" />
+<img width="1893" height="1015" alt="Anomaly Detection" src="https://github.com/user-attachments/assets/b24da55a-2013-457e-bce8-32c45b38d453" />
 
+### 11. Spending Forecast
 
-<img width="1895" height="1020" alt="Screenshot 2026-08-20 162041" src="https://github.com/user-attachments/assets/63bc406c-490f-4594-ae83-f910cc868e4a" />
-
-
----
-
-### 8. Financial Insights
-
-Deep statistical breakdowns, health scoring, and category trend analysis providing full visibility into spending habits.
-
-<img width="1896" height="942" alt="Screenshot 2026-08-20 161814" src="https://github.com/user-attachments/assets/9d849e80-f7d3-4847-9c18-5eacbaa1e6a4" />
-
-
-<img width="1892" height="1015" alt="Screenshot 2026-08-20 161846" src="https://github.com/user-attachments/assets/d913b3be-daa7-4162-87b7-aaa29d00a6bb" />
-
-
-<img width="1902" height="1019" alt="Screenshot 2026-08-20 161927" src="https://github.com/user-attachments/assets/bd8c3bf8-1f06-4be4-a60d-25341f478ad0" />
-
+<img width="1898" height="1011" alt="Spending Forecast" src="https://github.com/user-attachments/assets/f14e0ea1-9eaa-47d8-bf84-8e5628c653e1" />
 
 ---
 
-### 9. AI Assistant
+## System Architecture
 
-Interactive conversational Copilot powered by Google Gemini that answers real-time financial queries and provides context-aware guidance.
-
-<img width="1898" height="1009" alt="Screenshot 2026-08-20 163722" src="https://github.com/user-attachments/assets/2e8b2e02-1b76-49e3-82db-d829b022df59" />
-
-
-<img width="1902" height="1006" alt="Screenshot 2026-08-20 163755" src="https://github.com/user-attachments/assets/3c5b6b60-d593-4c15-83f0-db5728cae0e6" />
-
-
-<img width="1897" height="1005" alt="Screenshot 2026-08-20 163821" src="https://github.com/user-attachments/assets/8e6a39ca-193e-4902-bbf3-2e204faed668" />
-
-
-<img width="1897" height="1004" alt="Screenshot 2026-08-20 163846" src="https://github.com/user-attachments/assets/1c0cd1e0-869c-4cd5-b676-f128421ca701" />
-
----
-
-### 10. Subscriptions & Bills
-
-Automated recurring expense detection and tracking engine that identifies recurring vendor charges, renewal cycles, and cost anomalies.
-
-<img width="1898" height="1015" alt="Screenshot 2026-08-20 162059" src="https://github.com/user-attachments/assets/17f026eb-41cf-430c-a67b-e0f92619489c" />
-
-
-<img width="1895" height="1016" alt="Screenshot 2026-08-20 162130" src="https://github.com/user-attachments/assets/eede47ab-0ca1-4d82-b06b-23ebc82a03a2" />
-
-
----
-
-### 11. Unusual Expenses
-
-Unsupervised Machine Learning anomaly detection engine that flags suspicious purchases, high-risk outliers, and behavioral spending deviations.
-
-<img width="1893" height="1015" alt="Screenshot 2026-08-20 164632" src="https://github.com/user-attachments/assets/b24da55a-2013-457e-bce8-32c45b38d453" />
-
----
-### 12.Spending Forecast
-
-Additive time-series predictive modeling engine with confidence interval analysis that projects future cash flow requirements and seasonal expenditure cycles.
-
-<img width="1898" height="1011" alt="Screenshot 2026-08-20 164606" src="https://github.com/user-attachments/assets/f14e0ea1-9eaa-47d8-bf84-8e5628c653e1" />
-
----
-
-
-# 🏗️ Project Architecture
-
-```
-FinlyticsAI/
+```text
+Finlytics-AI/
 │
 ├── src/
 │   ├── components/
-│   ├── pages/
-│   ├── hooks/
-│   ├── services/
+│   │   ├── AIAdvisor.tsx
+│   │   ├── AddTransaction.tsx
+│   │   ├── Anomalies.tsx
+│   │   ├── Auth.tsx
+│   │   ├── BudgetPlanner.tsx
+│   │   ├── ComparisonEngine.tsx
+│   │   ├── Copilot.tsx
+│   │   ├── Dashboard.tsx
+│   │   ├── Forecast.tsx
+│   │   ├── Header.tsx
+│   │   └── Subscriptions.tsx
+│   │
+│   ├── ml/
+│   │   ├── categorizer.ts
+│   │   ├── forecaster.ts
+│   │   └── isolationForest.ts
+│   │
 │   ├── utils/
-│   └── assets/
+│   │   └── pdfGenerator.ts
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   ├── index.css
+│   └── types.ts
 │
 ├── server/
-│   ├── api/
-│   ├── ml/
-│   ├── database/
-│   └── middleware/
-│
-├── public/
-├── docs/
-│   └── screenshots/
+│   ├── db.ts
+│   └── ml-helper.ts
 │
 ├── finlytics.db
 ├── server.ts
 ├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── vite.config.ts
+├── index.html
 └── README.md
 ```
 
----
+## 🛠️ Technology Stack
 
-# 🛠 Technology Stack
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, TypeScript |
+| Build Tool | Vite |
+| Styling | Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | SQLite |
+| Generative AI | Google Gemini API |
+| AI Integration | Google GenAI SDK |
+| NLP | TF-IDF, Text Similarity |
+| Machine Learning | Isolation Forest |
+| Forecasting | Statistical Time-Series Analysis |
+| Authentication | bcryptjs, Session Tokens |
+| Data Visualization | Recharts |
+| PDF Generation | jsPDF, jsPDF AutoTable |
+| Icons | Lucide React |
 
-## Frontend
+## AI & Machine Learning Workflow
 
-- React 18
-- Vite
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- Lucide React
-- Recharts
+```text
+             Financial Transactions
+                       |
+                       v
+              Transaction Processing
+                       |
+                       v
+             ML-Based Categorization
+                  (TF-IDF)
+                       |
+                       v
+             Financial Feature Analysis
+                       |
+           +-----------+-----------+
+           |                       |
+           v                       v
+    Anomaly Detection         Spending Analysis
+    (Isolation Forest)              |
+           |                       v
+           |                 Expense Forecasting
+           |                       |
+           +-----------+-----------+
+                       |
+                       v
+              Financial Intelligence
+                       |
+             +---------+---------+
+             |                   |
+             v                   v
+        Gemini AI Advisor   AI Copilot
+             |                   |
+             +---------+---------+
+                       |
+                       v
+             Financial Dashboard
+                       |
+                       v
+               PDF Report Export
+```
 
-## Backend
+## ⚙️ Installation & Setup
 
-- Node.js
-- Express.js
-- SQLite
+### Prerequisites
 
-## Artificial Intelligence
+- Node.js (18 or later recommended).
+- npm.
+- Google Gemini API key.
 
-- Google Gemini API
-- Prompt Engineering
-
-## Machine Learning
-
-- TF-IDF Vectorizer
-- Isolation Forest
-- Statistical Analysis
-
-## Reports
-
-- jsPDF
-- jsPDF AutoTable
-
----
-
-# ⚙️ Installation
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/FinlyticsAI.git
+git clone https://github.com/Anis-h-coder/Finlytics-AI-Intelligent-Personal-Finance-Analytics-Platform.git
+```
 
-cd FinlyticsAI
+### 2. Navigate to the Project
 
+```bash
+cd Finlytics-AI-Intelligent-Personal-Finance-Analytics-Platform
+```
+
+### 3. Install Dependencies
+
+```bash
 npm install
 ```
 
-Create a `.env` file.
+### 4. Configure Environment Variables
+
+Create a `.env` file in the project root:
 
 ```env
-GEMINI_API_KEY=your_api_key
+GEMINI_API_KEY=your_gemini_api_key
 ```
 
-Run:
+Get your API key from [Google AI Studio](https://aistudio.google.com/apikey).
+
+**Important:** Keep your API key private. Never commit your `.env` file or expose the key in frontend code.
+
+### 5. Run the Application
 
 ```bash
 npm run dev
 ```
 
-Open:
+Open the application at:
 
+```text
+http://localhost:3000
 ```
-http://localhost:5173
-```
+
+The Express server hosts the application and mounts Vite middleware during development.
 
 ---
 
-# 📊 AI Workflow
+## Production Build
 
-```
-Bank Statement
-        │
-        ▼
-CSV Parser
-        │
-        ▼
-Transaction Classification
-        │
-        ▼
-ML Feature Extraction
-        │
-        ▼
-Isolation Forest Detection
-        │
-        ▼
-Financial Analytics
-        │
-        ▼
-Gemini AI Advisor
-        │
-        ▼
-Dashboard + PDF Reports
+Build the frontend and bundle the server:
+
+```bash
+npm run build
 ```
 
----
+Start the production server:
 
-# ✨ Future Enhancements
+```bash
+npm start
+```
 
-- Open Banking API Integration
-- Real-time Expense Notifications
-- Investment Portfolio Tracking
-- Voice Financial Assistant
-- OCR Receipt Scanner
-- Multi-Currency Support
-- Family Budget Management
-- AI Budget Planner
-- Subscription Detection
-- Mobile Application
+The application serves the production frontend from the `dist` directory.
 
----
+## 🔌 API Overview
 
-# 👨‍💻 Author
+The Express backend exposes REST API endpoints for the application's core functionality.
+
+| Module | Endpoint | Method |
+|---|---|---|
+| Authentication | `/api/auth/signup` | POST |
+| Authentication | `/api/auth/login` | POST |
+| Authentication | `/api/auth/me` | GET |
+| Demo Login | `/api/auth/demo` | POST |
+| Transactions | `/api/transactions` | GET, POST |
+| Bulk Transactions | `/api/transactions/bulk` | POST |
+| Delete Transaction | `/api/transactions/:id` | DELETE |
+| Analytics | `/api/analytics` | GET |
+| Forecast | `/api/forecast` | GET |
+| Budgets | `/api/budgets` | GET, POST |
+| Subscriptions | `/api/subscriptions` | GET |
+| Financial Goals | `/api/goals` | GET, POST |
+| Alerts | `/api/alerts` | GET |
+| Financial Health | `/api/financial-health` | GET |
+| Financial Comparison | `/api/comparison` | GET |
+| Merchant Intelligence | `/api/merchant-intelligence` | GET |
+| AI Copilot | `/api/copilot` | POST |
+| AI Financial Advice | `/api/advice` | GET |
+| OCR | `/api/ocr` | POST |
+
+Authenticated endpoints require a valid Bearer session token.
+
+## Security & Privacy Notes
+
+- Passwords are hashed using bcryptjs.
+- API requests for user financial data require authentication.
+- Gemini API credentials are read from server-side environment variables.
+- SQLite stores user and financial records locally.
+
+**Production considerations:** The current session store is in-memory, so sessions do not persist across server restarts or multiple server instances. Use a persistent session store, stronger cryptographically generated tokens, HTTPS, appropriate rate limiting, and a secure database deployment before handling real financial information.
+
+## Future Enhancements
+
+- Open Banking API integration.
+- Automated bank transaction synchronization.
+- Receipt scanning and OCR improvements.
+- Real-time financial notifications.
+- Multi-currency support.
+- Investment portfolio analytics.
+- Voice-enabled financial assistant.
+- Mobile application.
+- Advanced personalized financial recommendations.
+
+## Author
 
 **Anish Fathima**
 
-AI & Data Science Student
+B.Tech — Artificial Intelligence & Data Science
 
-GitHub: https://github.com/Anis-h-coder
+GitHub: [Anis-h-coder](https://github.com/Anis-h-coder)
 
----
+## License
 
-# 📄 License
-
-Licensed under the MIT License.
+This project is available under the MIT License.
 
 ---
 
-# ⭐ Support
-
-If you found this project useful, please consider giving it a ⭐ on GitHub.
+**Finlytics AI — Turning Financial Data into Intelligent Decisions.**
